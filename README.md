@@ -1,5 +1,14 @@
 <!--
 **IVixious/IVixious** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+
+<div align="center">
+  
+  <img width="100%" img src="link" alt="Welcome to my Profile!" />
+
+
+</div>
+
 -->
 
 Hi! I’m Valerisha 💜 (aka **IVixious**)
